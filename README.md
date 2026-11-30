@@ -1,12 +1,14 @@
 <p align="center">
-  <img src="documentation/hero.jpg" alt="Nine index cards pinned to cork for three weeks of SNL, lettered in Horatio Sans Serif">
+  <img src="documentation/hero.jpg" alt="Nine index cards pinned to cork, lettered in Horatio Sans Serif: DEC 5, DEC 12, DEC 19 / HORATIO, SANS, SERIF / LORNE, IPSUM, DOLOR">
 </p>
 
 # Horatio Sans Serif
 
 The handwriting on SNL's corkboard, as a font.
 
-When SNL announces a host, they [post a photo](https://x.com/nbcsnl/status/2124971266226421901) of index cards pinned to a corkboard: the date, the host and the musical guest, in black marker. I pulled the letters out of those posts and tried to make them into a font as true to the handwriting as I could. Now you can make your own. (The picture up top is SNL's Dec 5–19 board with the names wiped off and written back in.)
+**[See it set →](https://snl.rbtnguyen.com/font/)** · **[Make your own cards →](https://snl.rbtnguyen.com/)**
+
+When SNL announces a host, they [post a photo](https://x.com/nbcsnl/status/2124971266226421901) of index cards pinned to a corkboard: the date, the host and the musical guest, in black marker. I pulled the letters out of those posts and tried to make them into a font as true to the handwriting as I could. Now you can [make your own](https://snl.rbtnguyen.com/).
 
 ## Download
 
@@ -104,5 +106,3 @@ I wish I could take credit for the name but I actually already saw it mentioned 
 SIL Open Font License 1.1. See [OFL.txt](OFL.txt). Use it for anything, just don't sell the font on its own.
 
 Horatio Sans Serif is an independent fan project. It isn't affiliated with or endorsed by NBC or Saturday Night Live.
-
-— Binh
