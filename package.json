@@ -1,0 +1,24 @@
+{
+  "name": "horatio-sans-serif",
+  "version": "1.0.0",
+  "description": "A marker font traced from the index cards on SNL's corkboard.",
+  "author": "Binh Nguyen",
+  "license": "OFL-1.1",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rbtnguyen/horatio-sans-serif.git"
+  },
+  "keywords": ["font", "handwriting", "marker", "snl"],
+  "style": "horatio-sans-serif.css",
+  "files": [
+    "fonts/",
+    "horatio-sans-serif.css",
+    "OFL.txt",
+    "NOTICE.txt"
+  ],
+  "exports": {
+    ".": "./horatio-sans-serif.css",
+    "./horatio-sans-serif.css": "./horatio-sans-serif.css",
+    "./fonts/*": "./fonts/*"
+  }
+}
