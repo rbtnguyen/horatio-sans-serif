@@ -27,11 +27,13 @@ Or grab the zip from the latest [release](../../releases).
   font-family: "Horatio Sans Serif";
   src: url("HoratioSansSerif-Regular.woff2") format("woff2");
   font-weight: 400;
+  font-display: swap;
 }
 @font-face {
   font-family: "Horatio Sans Serif";
   src: url("HoratioSansSerif-Bold.woff2") format("woff2");
   font-weight: 700;
+  font-display: swap;
 }
 
 .card {
@@ -99,7 +101,7 @@ I cut about 500 letters out of the posts, picked three drawings of each, traced 
 
 ## Name
 
-I wish I could take credit for the name but I actually already saw it mentioned on [on Reddit](https://www.reddit.com/r/LiveFromNewYork/comments/bm3es3/anybody_want_to_test_out_this_font_i_made/emusz2k/) and it made me laugh. So that's the name. Until 1.0 it was called Cue Card, which doesn't really make sense since they're note cards so I changed it.
+I wish I could take credit for the name but I actually already saw it mentioned [on Reddit](https://www.reddit.com/r/LiveFromNewYork/comments/bm3es3/anybody_want_to_test_out_this_font_i_made/emusz2k/) and it made me laugh. So that's the name. Until 1.0 it was called Cue Card, which doesn't really make sense since they're note cards so I changed it.
 
 ## License
 
