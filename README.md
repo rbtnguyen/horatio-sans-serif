@@ -22,6 +22,23 @@ Or grab the zip from the latest [release](../../releases).
 
 ## Web
 
+```sh
+npm install horatio-sans-serif
+```
+
+```js
+import "horatio-sans-serif";
+```
+
+```css
+.card {
+  font-family: "Horatio Sans Serif", sans-serif;
+  font-synthesis: none;
+} /* the Bold is real, don't let the browser fake one */
+```
+
+Or self-host from `fonts/`:
+
 ```css
 @font-face {
   font-family: "Horatio Sans Serif";
@@ -35,14 +52,9 @@ Or grab the zip from the latest [release](../../releases).
   font-weight: 700;
   font-display: swap;
 }
-
-.card {
-  font-family: "Horatio Sans Serif";
-  font-synthesis: none;
-} /* the Bold is real, don't let the browser fake one */
 ```
 
-`horatio-sans-serif.css` has the same thing, pointing at `fonts/`. The Bold is the same letters with a fatter marker. The real cards never use it, but it's there.
+The Bold is the same letters with a fatter marker. The real cards never use it, but it's there (though it doesn’t look great IMO, maybe that I’ll try to fix that later).
 
 ## OpenType features
 
