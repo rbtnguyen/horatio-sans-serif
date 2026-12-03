@@ -101,7 +101,7 @@ Whoever writes the cards tucks the letter after a T under its arm: TH, TT, TY, a
   <img src="documentation/charset.png" width="420" alt="The character set: A to Z, 0 to 9, punctuation and accented capitals">
 </p>
 
-Q, the punctuation and most of the accent marks are drawn to match, since the posts never had them. U, V, W, X and Z only showed up once or twice, so some of their drawings are close cousins.
+The punctuation and most of the accent marks are drawn to match, since the posts never had them. U, V, W, X and Z only showed up once or twice, so some of their drawings are close cousins.
 
 ## How it's made
 
