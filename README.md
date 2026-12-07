@@ -34,7 +34,7 @@ import "horatio-sans-serif";
 .card {
   font-family: "Horatio Sans Serif", sans-serif;
   font-synthesis: none;
-} /* the Bold is real, don't let the browser fake one */
+}
 ```
 
 Or self-host from `fonts/`:
@@ -54,7 +54,7 @@ Or self-host from `fonts/`:
 }
 ```
 
-The Bold is the same letters with a fatter marker. The real cards never use it, but it's there (though it doesn’t look great IMO, maybe that I’ll try to fix that later).
+The Bold is the same letters with a fatter marker. The real cards never use it, but it's there (though it doesn't look great IMO, maybe I'll fix that later).
 
 ## OpenType features
 
@@ -91,7 +91,7 @@ Lowercase keys type the second drawing of each capital, for apps that hide OpenT
   <img src="documentation/tuck.png" alt="TIMOTHÉE MATT twice: full height on the left, with the letters after each T tucked under its arm on the right">
 </p>
 
-Whoever writes the cards tucks the letter after a T under its arm: TH, TT, TY, all of them. So every plain letter has a shorter `.tuck` drawing that slides in after a T, kerned against each T drawing. It chains, so MATT and NAVARRETTE come out right. Accented letters stay full height because the accent needs the room.
+Whoever writes the cards tucks the letter after a T under its arm, whatever the letter is. So every plain letter has a shorter `.tuck` drawing that slides in after a T, kerned against each T drawing. It chains, so MATT and NAVARRETTE come out right. Accented letters stay full height because the accent needs the room.
 
 ## Glyphs
 
@@ -101,7 +101,7 @@ Whoever writes the cards tucks the letter after a T under its arm: TH, TT, TY, a
   <img src="documentation/charset.png" width="420" alt="The character set: A to Z, 0 to 9, punctuation and accented capitals">
 </p>
 
-The punctuation and most of the accent marks are drawn to match, since the posts never had them. U, V, W, X and Z only showed up once or twice, so some of their drawings are close cousins.
+The punctuation and most of the accent marks are drawn to match, since the posts never had them. U, V, W, X and Z only showed up once or twice, so some of their drawings look pretty similar.
 
 ## How it's made
 
@@ -109,7 +109,7 @@ The punctuation and most of the accent marks are drawn to match, since the posts
   <img src="documentation/journey.png" alt="TIMOTHÉE CHALAMET in four versions of the font: v0.1, v0.2, v0.4 and 1.0">
 </p>
 
-I cut about 500 letters out of the posts, picked three drawings of each, traced their outlines, and evened them out to one height and one stroke width. Then came spacing, a Bold, smoothing the edges, and the tuck.
+I cut about 500 letters out of the posts, picked three drawings of each, traced their outlines, and evened them out to one height and one stroke width. After that I did the spacing, made a Bold, smoothed the edges and added the tuck.
 
 ## Name
 
@@ -119,4 +119,4 @@ I wish I could take credit for the name but I actually already saw it mentioned 
 
 SIL Open Font License 1.1. See [OFL.txt](OFL.txt). Use it for anything, just don't sell the font on its own.
 
-Horatio Sans Serif is an independent fan project. It isn't affiliated with or endorsed by NBC or Saturday Night Live.
+Horatio Sans Serif is an independent fan project. Not affiliated with or endorsed by NBC or Saturday Night Live.
