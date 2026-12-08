@@ -6,8 +6,7 @@
 
 The handwriting they use to announce SNL hosts and musical guests, as a font.
 
-**[Font website](https://snl.rbtnguyen.com/font/)**
-**[Make your own cards →](https://snl.rbtnguyen.com/)**
+**[Font website](https://snl.rbtnguyen.com/font/)** | **[Make your own cards](https://snl.rbtnguyen.com/)**
 
 When SNL announces a host, they [post a photo](https://x.com/nbcsnl/status/2124971266226421901) of index cards pinned to a corkboard: the date, the host and the musical guest, in black marker. I pulled the letters out of those posts and tried to make them into a font as true to the handwriting as I could. Now you can [make your own](https://snl.rbtnguyen.com/).
 
@@ -96,7 +95,7 @@ Whoever writes the cards tucks the letter after a T under its arm, whatever the 
 
 ## Glyphs
 
-268 of them: A–Z and 0–9 in three drawings each, a `.tuck` drawing of every letter, 44 accented capitals, `$`, `&` and punctuation. Notably missing `@` and `%`. Might add them in the future
+268 of them: A–Z and 0–9 in three drawings each, a `.tuck` drawing of every letter, 44 accented capitals, `$`, `&` and punctuation. Notably missing `@` and `%`. Might add them in the future.
 
 <p align="center">
   <img src="documentation/charset.png" width="420" alt="The character set: A to Z, 0 to 9, punctuation and accented capitals">
