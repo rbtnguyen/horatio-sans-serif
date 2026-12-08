@@ -4,9 +4,10 @@
 
 # Horatio Sans Serif
 
-The handwriting on SNL's corkboard, as a font.
+The handwriting they use to announce SNL hosts and musical guests, as a font.
 
-**[See it set →](https://snl.rbtnguyen.com/font/)** · **[Make your own cards →](https://snl.rbtnguyen.com/)**
+**[Font website](https://snl.rbtnguyen.com/font/)**
+**[Make your own cards →](https://snl.rbtnguyen.com/)**
 
 When SNL announces a host, they [post a photo](https://x.com/nbcsnl/status/2124971266226421901) of index cards pinned to a corkboard: the date, the host and the musical guest, in black marker. I pulled the letters out of those posts and tried to make them into a font as true to the handwriting as I could. Now you can [make your own](https://snl.rbtnguyen.com/).
 
@@ -95,7 +96,7 @@ Whoever writes the cards tucks the letter after a T under its arm, whatever the 
 
 ## Glyphs
 
-268 of them: A–Z and 0–9 in three drawings each, a `.tuck` drawing of every letter, 44 accented capitals, `$`, `&` and punctuation.
+268 of them: A–Z and 0–9 in three drawings each, a `.tuck` drawing of every letter, 44 accented capitals, `$`, `&` and punctuation. Notably missing `@` and `%`. Might add them in the future
 
 <p align="center">
   <img src="documentation/charset.png" width="420" alt="The character set: A to Z, 0 to 9, punctuation and accented capitals">
@@ -103,17 +104,9 @@ Whoever writes the cards tucks the letter after a T under its arm, whatever the 
 
 The punctuation and most of the accent marks are drawn to match, since the posts never had them. U, V, W, X and Z only showed up once or twice, so some of their drawings look pretty similar.
 
-## How it's made
-
-<p align="center">
-  <img src="documentation/journey.png" alt="TIMOTHÉE CHALAMET in four versions of the font: v0.1, v0.2, v0.4 and 1.0">
-</p>
-
-I cut about 500 letters out of the posts, picked three drawings of each, traced their outlines, and evened them out to one height and one stroke width. After that I did the spacing, made a Bold, smoothed the edges and added the tuck.
-
 ## Name
 
-I wish I could take credit for the name but I actually already saw it mentioned [on Reddit](https://www.reddit.com/r/LiveFromNewYork/comments/bm3es3/anybody_want_to_test_out_this_font_i_made/emusz2k/) and it made me laugh. So that's the name. Until 1.0 it was called Cue Card, which doesn't really make sense since they're note cards so I changed it.
+I wish I could take credit for the name but I actually already saw it mentioned [on Reddit](https://www.reddit.com/r/LiveFromNewYork/comments/bm3es3/anybody_want_to_test_out_this_font_i_made/emusz2k/) and it made me chuckle.
 
 ## License
 
